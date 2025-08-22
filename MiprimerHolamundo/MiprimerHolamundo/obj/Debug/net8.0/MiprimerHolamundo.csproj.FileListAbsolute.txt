@@ -1,0 +1,14 @@
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\bin\Debug\net8.0\MiprimerHolamundo.exe
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\bin\Debug\net8.0\MiprimerHolamundo.deps.json
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\bin\Debug\net8.0\MiprimerHolamundo.runtimeconfig.json
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\bin\Debug\net8.0\MiprimerHolamundo.dll
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\bin\Debug\net8.0\MiprimerHolamundo.pdb
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\MiprimerHolamundo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\MiprimerHolamundo.AssemblyInfoInputs.cache
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\MiprimerHolamundo.AssemblyInfo.cs
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\MiprimerHolamundo.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\MiprimerHolamundo.dll
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\refint\MiprimerHolamundo.dll
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\MiprimerHolamundo.pdb
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\MiprimerHolamundo.genruntimeconfig.cache
+C:\Users\Alumno\Documents\Jheremy_Silescsharp\MiprimerHolamundo\MiprimerHolamundo\obj\Debug\net8.0\ref\MiprimerHolamundo.dll
